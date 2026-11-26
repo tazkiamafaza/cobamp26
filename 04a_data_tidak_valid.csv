@@ -1,0 +1,36 @@
+﻿id_stasiun;lokasi;sumber_emisi_dominan;indeks_kualitas_udara_aqi;konsentrasi_pm25;estimasi_sampah_harian_kg;status_risiko_lingkungan
+ENV-001;Surabaya;Permukiman;abc;41.2;2.46;Sedang
+ENV-002;Balikpapan;Transportasi;-138;59.3;6.32;Sedang
+ENV-003;Jakarta Selatan;Komersial;79;-30.6;6.64;Rendah
+;Semarang;Industri;134;50.5;2.49;Sedang
+ENV-005;;Industri;118;57.4;16.41;Tinggi
+ENV-006;Denpasar;Transportasi;;43.5;5.65;Sedang
+ENV-007;Palembang;Transportasi;68;29.9;xx;Tinggi
+ENV-008;Denpasar;Transportasi;118;52.4;16.91;Tinggi
+ENV-009;Surabaya;Industri;161;83.9;2.66;Tinggi
+ENV-010;Medan;Transportasi;149;80.6;2.79;Sedang
+ENV-011;Bandung;Industri;42;20.3;12.85;Sedang
+ENV-012;Surabaya;Permukiman;54;27.5;13.68;Sedang
+ENV-013;Medan;Industri;135;57.2;9.94;Sedang
+ENV-014;Jakarta Selatan;Industri;47;23.1;3.05;Rendah
+ENV-015;Balikpapan;Permukiman;49;25.5;14.01;Tinggi
+ENV-016;Makassar;Komersial;93;49.1;5.16;Sedang
+ENV-017;Denpasar;Komersial;74;40.2;13.59;Sedang
+ENV-018;Bandung;Industri;91;42.8;7.04;Sedang
+ENV-019;Jakarta Selatan;Transportasi;114;61.2;6.45;Sedang
+ENV-020;Medan;Industri;127;52.8;5.47;Sedang
+ENV-021;Balikpapan;Permukiman;50;26.7;13.13;Sedang
+ENV-022;Semarang;Transportasi;204;90.8;2.0;Tinggi
+ENV-023;Yogyakarta;Transportasi;158;73.7;2.39;Tinggi
+ENV-024;Semarang;Komersial;97;49.1;8.75;Sedang
+ENV-025;Balikpapan;Industri;89;36.6;8.99;Sedang
+ENV-026;Surabaya;Komersial;78;42.1;17.17;Tinggi
+ENV-027;Denpasar;Industri;92;42.3;15.54;Tinggi
+ENV-028;Palembang;Industri;145;75.0;4.44;Sedang
+ENV-029;Yogyakarta;Permukiman;102;52.5;4.08;Sedang
+ENV-030;Denpasar;Pertanian;104;44.9;8.52;Sedang
+ENV-031;Medan;Transportasi;151;70.1;10.46;Tinggi
+ENV-032;Balikpapan;Industri;167;68.3;16.2;Tinggi
+ENV-033;Balikpapan;Komersial;69;37.6;11.79;Sedang
+ENV-034;Surabaya;Komersial;73;35.6;17.98;Tinggi
+ENV-035;Balikpapan;Transportasi;129;59.3;2.94;Sedang

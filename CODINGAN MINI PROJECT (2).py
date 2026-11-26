@@ -83,7 +83,7 @@ import csv
 import os
 
 # Path file CSV menggunakan raw string (r"...")
-file_csv = r"d:\KULIAH\PRAK PROKOM\MINI PROJECT\data_pemantauan_lingkungan.csv"
+file_csv = r"d:\data_pemantauan_lingkungan.csv"
 
 class AnalisisLingkungan:
     def __init__(self, file_csv):
@@ -264,11 +264,11 @@ class AnalisisLingkungan:
             for i, k in enumerate(hasil_lokasi, start=1):
                 print(f"{i:<4} {k['lokasi']:<18} {k['rata_aqi']:<15.2f} {k['varians_aqi']:<12.2f} {k['std_dev_aqi']:<12.2f} {k['rata_pm25']:<12.2f} {k['kategori']}")
 
-                print("\n--- ANALISIS STATISTIK KUALITAS UDARA ---")
-                print(f"varians AQI : {k['varians_aqi']:.2f}")
-                print(f"standar deviasi AQI : {k['std_dev_aqi']:.2f}")
-                print(f"variansi PM2.5 : {k['varians_pm25']:.2f}")
-                print(f"standar deviasi PM2.5 : {k['std_dev_pm25']:.2f}")
+                #print("\n--- ANALISIS STATISTIK KUALITAS UDARA ---")
+                #print(f"varians AQI : {k['varians_aqi']:.2f}")
+                #print(f"standar deviasi AQI : {k['std_dev_aqi']:.2f}")
+                #print(f"variansi PM2.5 : {k['varians_pm25']:.2f}")
+                #print(f"standar deviasi PM2.5 : {k['std_dev_pm25']:.2f}")
 
         print("=" * 115)
         lokasi_tertinggi = hasil_lokasi[-1]
@@ -338,7 +338,7 @@ def proses_semua_lokasi(data_valid):
 
 def tampilkan_hasil_analisis(tujuan_user="", sedang_sakit=False):
     print("\nASISTEN: Baik, sebentar saya proses data lingkungan dan menghitung rata-rata indeks AQI...")
-    analisis = AnalisisLingkungan(file_csv="d:\KULIAH\PRAK PROKOM\MINI PROJECT\data_pemantauan_lingkungan.csv")
+    analisis = AnalisisLingkungan(file_csv="data_pemantauan_lingkungan.csv")
     data_valid = analisis.baca_dan_validasi_csv()
     hasil_lokasi = analisis.proses_semua_lokasi(data_valid)
 
@@ -389,7 +389,7 @@ def tampilkan_hasil_analisis(tujuan_user="", sedang_sakit=False):
 
 
 def analisis_probabilitas(lokasi_tujuan):
-    data_valid = AnalisisLingkungan("d:\KULIAH\PRAK PROKOM\MINI PROJECT\data_pemantauan_lingkungan.csv").baca_dan_validasi_csv()
+    data_valid = AnalisisLingkungan("data_pemantauan_lingkungan.csv").baca_dan_validasi_csv()
 
     if len(data_valid) == 0:
         print("Tidak ada data valid.")
@@ -448,7 +448,7 @@ def sesi_percakapan():
     
         if "iya" in jawab_indeks: 
             lokasi_tujuan = input ("ASISTEN: Silakan ketik nama lokasi yang ingin dicek: ").strip()
-            AnalisisLingkungan("d:\KULIAH\PRAK PROKOM\MINI PROJECT\data_pemantauan_lingkungan.csv").tampilkan_hasil_analisis(tujuan_user=lokasi_tujuan)
+            AnalisisLingkungan("data_pemantauan_lingkungan.csv").tampilkan_hasil_analisis(tujuan_user=lokasi_tujuan)
             print
         else:
             print("\nASISTEN: Baiklah kalau begitu. Silakan pilih menu '6' untuk keluar dari program.")
@@ -503,10 +503,9 @@ class AkunPengguna:
             print("Silahlan pilih menu '3' untuk rekomendasi tujuan.")
         else:
             print("Login gagal! Username atau password salah.")
-
     def tampilkan_hasil_analisis(self, tujuan_user="", sedang_sakit=False):
         """Mengakses tampilan hasil analisis melalui objek AnalisisLingkungan."""
-        AnalisisLingkungan("d:\KULIAH\PRAK PROKOM\MINI PROJECT\data_pemantauan_lingkungan.csv").tampilkan_hasil_analisis(tujuan_user, sedang_sakit)
+        AnalisisLingkungan("data_pemantauan_lingkungan.csv").tampilkan_hasil_analisis(tujuan_user, sedang_sakit)
 
 
 def main():
